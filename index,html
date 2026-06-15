@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Seleccionar color de fondo</title>
+</head>
+<body>
+
+<script>
+    var color;
+
+    color = prompt(
+        "Escoge un color:\n1 = Rojo\n2 = Azul\n3 = Verde\n4 = Amarillo\n5 = Morado\n6 = Naranja",
+        "1"
+    );
+
+    if (color == "1") {
+        document.bgColor = "#FF0000"; // Rojo
+    }
+    else if (color == "2") {
+        document.bgColor = "#0000FF"; // Azul
+    }
+    else if (color == "3") {
+        document.bgColor = "#00FF00"; // Verde
+    }
+    else if (color == "4") {
+        document.bgColor = "#FFFF00"; // Amarillo
+    }
+    else if (color == "5") {
+        document.bgColor = "#800080"; // Morado
+    }
+    else if (color == "6") {
+        document.bgColor = "#FFA500"; // Naranja
+    }
+    else {
+        document.write("<h2>Opción no válida</h2>");
+    }
+</script>
+
+</body>
+</html>
